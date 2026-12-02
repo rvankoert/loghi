@@ -1,5 +1,5 @@
 #!/bin/bash
-VERSION=2.3.1alpha
+VERSION=2.3.2
 set -e
 set -o pipefail
 
