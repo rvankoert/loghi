@@ -79,7 +79,8 @@ RUN git clone https://github.com/knaw-huc/loghi-htr.git /src/loghi-htr && \
   xlsxwriter==3.2.3 \
   six \
   Pillow==12.1.1 \
-  "fastapi[standard]==0.115.12" \
+  "fastapi[standard]==0.165.0" \
+  "starlette>=1.6.0,<2.0" \
   uvicorn==0.34.2 \
   typing-extensions==4.15.0 \
   psutil==7.0.0 \

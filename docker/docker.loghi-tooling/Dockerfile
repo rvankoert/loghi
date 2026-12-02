@@ -2,7 +2,8 @@ FROM docker.base
 
 EXPOSE 9006
 
-RUN useradd -u 1000 rutger
+# not necessary with ubuntu26.04 as base as that already has an ubuntu user with id 1000
+#RUN useradd -u 1000 rutger
 
 RUN apt-get  update && \
   apt-get install -y locales && rm -rf /var/lib/apt

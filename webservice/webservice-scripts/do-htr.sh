@@ -32,6 +32,6 @@ find "$DIR" -name '*.png' | while read input_path; do
     -F "identifier=$base" \
     -F "whitelist=model_name" \
     -F "whitelist=git_hash" \
-    http://localhost:5001/predict
+    http://localhost:5000/predict
 done
 
